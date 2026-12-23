@@ -1,0 +1,68 @@
+{
+  "normal": {
+    "bleu": 4.07,
+    "chrf": 21.92,
+    "n": 6358,
+    "by_source": {
+      "dictionary": {
+        "bleu": 1.11,
+        "chrf": 17.03,
+        "n": 102
+      },
+      "news": {
+        "bleu": 4.12,
+        "chrf": 22.17,
+        "n": 5740
+      },
+      "textbook": {
+        "bleu": 3.87,
+        "chrf": 18.51,
+        "n": 516
+      }
+    }
+  },
+  "zeros": {
+    "bleu": 0.06,
+    "chrf": 13.89,
+    "n": 6358,
+    "by_source": {
+      "dictionary": {
+        "bleu": 0.2,
+        "chrf": 15.87,
+        "n": 102
+      },
+      "news": {
+        "bleu": 0.07,
+        "chrf": 13.92,
+        "n": 5740
+      },
+      "textbook": {
+        "bleu": 0.1,
+        "chrf": 12.66,
+        "n": 516
+      }
+    }
+  },
+  "shuffle": {
+    "bleu": 0.47,
+    "chrf": 14.71,
+    "n": 6358,
+    "by_source": {
+      "dictionary": {
+        "bleu": 0.24,
+        "chrf": 12.62,
+        "n": 102
+      },
+      "news": {
+        "bleu": 0.45,
+        "chrf": 14.87,
+        "n": 5740
+      },
+      "textbook": {
+        "bleu": 0.84,
+        "chrf": 12.22,
+        "n": 516
+      }
+    }
+  }
+}

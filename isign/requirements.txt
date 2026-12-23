@@ -1,0 +1,9 @@
+# Training and translation (Python 3.10). Install PyTorch with CUDA first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+numpy
+pandas
+tqdm
+transformers
+sentencepiece
+sacrebleu
+huggingface_hub

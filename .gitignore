@@ -21,3 +21,13 @@ view_frames/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Data, runs and trained weights (iSign is gated: do not commit)
+data/
+runs/
+clips/
+review/
+*.npz
+*.npy
+best.pt
+last.pt

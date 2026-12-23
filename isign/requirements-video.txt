@@ -1,0 +1,2 @@
+# Keypoint extraction from video. Use a separate environment: it needs an older NumPy.
+mediapipe==0.10.21
